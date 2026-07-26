@@ -1,0 +1,26 @@
+{
+  "name": "devlokalize-cli",
+  "version": "1.0.0",
+  "description": "Command-line tool to push and pull translations from DevLokalize.",
+  "type": "module",
+  "bin": {
+    "devlokalize": "./bin/devlokalize.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cooltech90/devlokalize-cli"
+  },
+  "keywords": [
+    "devlokalize",
+    "localization",
+    "i18n",
+    "translation"
+  ]
+}
